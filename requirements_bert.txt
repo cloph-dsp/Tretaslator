@@ -1,0 +1,21 @@
+# Requirements for BERT-based training (Tretometro)
+# Use with Python 3.10: py -3.10 -m venv venv_bert && venv_bert\Scripts\activate && pip install -r requirements_bert.txt
+
+# Deep Learning Framework
+torch>=2.0.0
+tensorflow>=2.13.0
+
+# Transformers and NLP
+transformers>=4.30.0
+datasets>=2.14.0
+accelerate>=0.20.0
+huggingface-hub>=0.16.0
+tokenizers>=0.13.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Optional: GPU support (uncomment for CUDA)
+# torch --index-url https://download.pytorch.org/whl/cu118
